@@ -28,6 +28,8 @@ const CDP = process.env.CDP_PATH ||
   '<项目根目录>/shared/cdp';
 const { launch, openPage, sleep } = require(CDP);
 
+require('./lib/env')();   // 本地凭据：读 .secrets/router.env（不进仓库）
+
 const ROUTER = process.env.ROUTER_IP;
 const USER = process.env.RUSER;
 const PASS = process.env.RPASS;

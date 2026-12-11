@@ -37,6 +37,8 @@ const { launch, openPage, sleep } = require(CDP);
 // 整串永远不等于 "-8"，真故障会被静默放过。
 const { judgeApiResult } = require('./lib/api-judge');
 
+require('./lib/env')();   // 本地凭据：读 .secrets/router.env（不进仓库）
+
 const ROUTER = process.env.ROUTER_IP;
 
 /* 路由器地址与登录名一律从环境变量读：仓库里不写任何内网信息 */

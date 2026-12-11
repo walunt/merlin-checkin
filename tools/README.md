@@ -5,10 +5,15 @@
 ## 环境准备
 
 ```sh
-export CHROME_BIN="/tmp/pw-cache/chromium-1248/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing"
+export ROUTER_IP='<路由器地址>'
 export RUSER='<路由器登录名>'
 export RPASS='<路由器密码>'
+export CHROME_BIN="/tmp/pw-cache/chromium-1248/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing"
 ```
+
+也可以在项目根建 `.secrets/router.env`（每行 `KEY=VALUE`，已被 `.gitignore` 排除），
+`deploy.js` / `verify-only.js` / `checkin-probe.js` / `checkin-run.js` 会自动读取，不必每次 export。
+仓库里不写任何内网信息，缺变量时脚本会直接报错退出，不会误连到别的设备。
 
 Chromium 若不存在，从 `~/Library/Caches/ms-playwright/chromium-1243` 复制到 `/tmp/pw-cache/chromium-1248`。
 

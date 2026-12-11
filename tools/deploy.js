@@ -9,6 +9,8 @@ const fs = require('fs');
 const { launch, openPage, sleep } = require('../shared/cdp');
 const { judgeApiResult } = require('./lib/api-judge');
 
+require('./lib/env')();   // 本地凭据：读 .secrets/router.env（不进仓库）
+
 const ROUTER = process.env.ROUTER_IP;
 const USER = process.env.RUSER;
 const PASS = process.env.RPASS || process.env.DSH_SECRET_ROUTER_RPASS;
