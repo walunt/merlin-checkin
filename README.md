@@ -10,11 +10,30 @@
 
 ---
 
+## 下载安装
+
+安装包在 [Releases](https://github.com/walunt/merlin-checkin/releases/latest) 页：
+
+| 项 | 值 |
+| --- | --- |
+| 文件 | `checkin.tar.gz` |
+| 大小 | 2019.0 KB |
+| md5 | `88570fbcdc23b2fceb734420ec4fc71b` |
+
+装法：路由器打开软件中心 →「离线安装」页 → 上传这个 `checkin.tar.gz` → 等它自己装完
+（约 10~20 秒），装好后软件中心会出现「签到助手」入口，点进去配任务。
+卸载走软件中心页面即可，`uninstall.sh` 会一并清理脚本、启动链接与配置目录。
+
+> `checkin.tar.gz` 是构建产物，不进 git 仓库（`.gitignore` 里忽略），每次发版从
+> Release 页下载。自己构建见下文「六、构建 / 部署 / 验证」。
+
+---
+
 ## 一、当前状态
 
 | 项 | 值 |
 | --- | --- |
-| 线上版本 | `1.16`，包 md5 `88570fbcdc23b2fceb734420ec4fc71b` |
+| 线上版本 | `1.16`，包 md5 `88570fbcdc23b2fceb734420ec4fc71b`（[Release v1.16](https://github.com/walunt/merlin-checkin/releases/tag/v1.16)） |
 | 真机 | 华硕 RT-AX86U，`<ROUTER_IP>`，软件中心 v1.9.66，内核 4.1.52（hnd 平台） |
 | 主程序 | Go 1.27.5 交叉编译（ARM 32 位静态）+ UPX，约 1.9MB |
 | 最近一次真机验证 | 1.16（2026-12-10 23:49，真实浏览器）：22 项全过——版本标签、任务列表、编辑器三组、Cookie 回填、历史展开、日志弹层三块对齐、无 JS 报错；证据 `docs/shots/1.16/` |
