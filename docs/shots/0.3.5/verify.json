@@ -1,0 +1,113 @@
+{
+  "steps": [
+    {
+      "name": "版本标签 0.3.5",
+      "pass": true,
+      "detail": "0.3.5 · 本系统由核桃制作"
+    },
+    {
+      "name": "初始 1 条任务",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "点新增后编辑器打开",
+      "pass": true,
+      "detail": "新增任务"
+    },
+    {
+      "name": "点新增但未确定：列表仍是 1 条",
+      "pass": true,
+      "detail": "count=1"
+    },
+    {
+      "name": "取消后编辑器关闭",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "取消后列表仍 1 条（无残留）",
+      "pass": true,
+      "detail": "count=1"
+    },
+    {
+      "name": "确定后列表 2 条",
+      "pass": true,
+      "detail": "count=2"
+    },
+    {
+      "name": "确定后出现新任务名",
+      "pass": true,
+      "detail": "什么值得买/验收临时任务"
+    },
+    {
+      "name": "确定后提示加入列表",
+      "pass": true,
+      "detail": "新任务已加入列表，记得点下方「提交」保存到路由器。"
+    },
+    {
+      "name": "删除临时任务后回到 1 条",
+      "pass": true,
+      "detail": "count=1"
+    },
+    {
+      "name": "编辑后取消：名字未变",
+      "pass": true,
+      "detail": "什么值得买 | 原=什么值得买"
+    },
+    {
+      "name": "编辑后确定：列表 1 条且名字正确",
+      "pass": true,
+      "detail": "什么值得买"
+    },
+    {
+      "name": "预设进草稿：列表仍是 1 条",
+      "pass": true,
+      "detail": "count=1"
+    },
+    {
+      "name": "预设打开编辑器",
+      "pass": true,
+      "detail": "新增任务"
+    },
+    {
+      "name": "预设取消后列表不变",
+      "pass": true,
+      "detail": "count=1"
+    },
+    {
+      "name": "提交日志「已同步」",
+      "pass": true,
+      "detail": " 启动签到助手主程序...\n【2026-12-09 17:04:22】checkin 0.3.5 启动，pid=15003\n【2026-12-09 17:04:22】每日执行时刻：08:00\n【2026年12月09日 17:04:22】: 主进程启动成功，pid：15003\n \n"
+    },
+    {
+      "name": "主程序启动版本 0.3.5",
+      "pass": true,
+      "detail": "checkin 0.3.5 启动"
+    },
+    {
+      "name": "立即签到有结果",
+      "pass": true,
+      "detail": "09 17:04:26）\n【2026-12-09 17:04:26】开始执行任务：什么值得买（adapter）\n【2026-12-09 17:04:27】  ☑️ 今日已签到\n【2026-12-09 17:04:27】本轮全部成功\n【2026-12-09 17:04:27】本轮完成：成功 0，已签到 1，失败 0\n \n"
+    },
+    {
+      "name": "dbus 只有 smzdm_2",
+      "pass": true,
+      "detail": "smzdm_2"
+    },
+    {
+      "name": "dbus 版本 0.3.5",
+      "pass": true,
+      "detail": "0.3.5"
+    },
+    {
+      "name": "dbus 任务名正确",
+      "pass": true,
+      "detail": "什么值得买"
+    }
+  ],
+  "fails": [],
+  "version": "0.3.5 · 本系统由核桃制作",
+  "dbus": "{\"ids\":\"smzdm_2\",\"version\":\"0.3.5\",\"name\":\"什么值得买\"}",
+  "errors": []
+}

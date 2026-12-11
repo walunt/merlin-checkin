@@ -1,0 +1,51 @@
+#!/bin/sh
+#
+# demoapp 主程序（示例守护进程）
+#
+# 真实插件通常把这个位置换成一个静态编译的二进制，文件名必须和模块名一致。
+# 这里用 shell 实现，是为了让模板不依赖交叉编译工具链也能跑通全流程。
+#
+# 重要区别（踩坑点）：
+#   如果 bin/demoapp 是 ELF 二进制，`pidof demoapp` 能直接拿到 pid；
+#   如果它是个 shell 脚本，进程名会是 sh，pidof demoapp 就抓不到了。
+#   所以模板统一用 pidfile 记录 pid，脚本和二进制两种情况都能工作。
+#
+# 运行约定：
+#   * 由 scripts/demoapp_config.sh 在 ${KSROOT}/configs/demoapp 下启动
+#   * 把自己的 pid 写进 demoapp.pid
+#   * 收到 TERM/INT 时清理 pidfile 后退出
+
+KSROOT="${KSROOT:-/koolshare}"
+CONF_DIR="${KSROOT}/configs/demoapp"
+PIDFILE="${CONF_DIR}/demoapp.pid"
+HB="${CONF_DIR}/heartbeat.log"
+INTERVAL="${DEMOAPP_INTERVAL:-10}"
+
+mkdir -p "${CONF_DIR}"
+
+# 单实例保护
+if [ -f "${PIDFILE}" ]; then
+	OLD=$(cat "${PIDFILE}" 2>/dev/null)
+	if [ -n "${OLD}" ] && kill -0 "${OLD}" 2>/dev/null; then
+		echo "demoapp already running (pid ${OLD})" >&2
+		exit 1
+	fi
+fi
+
+echo $$ >"${PIDFILE}"
+echo "$(date '+%Y-%m-%d %H:%M:%S') demoapp started, pid=$$" >>"${HB}"
+
+cleanup() {
+	rm -f "${PIDFILE}"
+	echo "$(date '+%Y-%m-%d %H:%M:%S') demoapp stopped, pid=$$" >>"${HB}"
+	exit 0
+}
+trap cleanup TERM INT HUP
+
+while :; do
+	sleep "${INTERVAL}" &
+	wait $!
+	echo "$(date '+%Y-%m-%d %H:%M:%S') heartbeat" >>"${HB}"
+	# 日志自截断，避免长期运行撑爆 jffs
+	tail -n 200 "${HB}" >"${HB}.tmp" 2>/dev/null && mv "${HB}.tmp" "${HB}"
+done

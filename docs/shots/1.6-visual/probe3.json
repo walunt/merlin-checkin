@@ -1,0 +1,164 @@
+{
+  "matched": {
+    ".ck_table thead th": "ERR {\"code\":-32000,\"message\":\"CSS agent was not enabled\"}",
+    ".ck_table td span.ck_badge": "ERR {\"code\":-32000,\"message\":\"CSS agent was not enabled\"}",
+    ".ck_link": "ERR {\"code\":-32000,\"message\":\"CSS agent was not enabled\"}",
+    ".ck_hint": "ERR {\"code\":-32000,\"message\":\"CSS agent was not enabled\"}",
+    "#checkin_status": "ERR {\"code\":-32000,\"message\":\"CSS agent was not enabled\"}"
+  },
+  "pixel": {
+    "thColor": "rgb(0, 0, 0)",
+    "fill": "rgb(0, 0, 0)",
+    "thFont": "12px",
+    "thAlign": "center",
+    "badgeColor": "rgb(255, 204, 0)",
+    "badgeWebkitFill": "rgb(255, 204, 0)",
+    "linkColor": "rgb(255, 255, 255)",
+    "linkDangerColor": "rgb(255, 255, 255)"
+  },
+  "ed": {
+    "editor": {
+      "y": 297,
+      "h": 666,
+      "x": 397,
+      "w": 808
+    },
+    "rows": [
+      {
+        "y": 341,
+        "h": 60,
+        "x": 412,
+        "w": 778
+      },
+      {
+        "y": 401,
+        "h": 62,
+        "x": 412,
+        "w": 778
+      },
+      {
+        "y": 462,
+        "h": 79,
+        "x": 412,
+        "w": 778
+      },
+      {
+        "y": 542,
+        "h": 79,
+        "x": 412,
+        "w": 778
+      },
+      {
+        "y": 0,
+        "h": 0,
+        "x": 0,
+        "w": 0
+      },
+      {
+        "y": 0,
+        "h": 0,
+        "x": 0,
+        "w": 0
+      },
+      {
+        "y": 793,
+        "h": 111,
+        "x": 412,
+        "w": 778
+      }
+    ],
+    "fields": [
+      {
+        "label": "任务 ID（唯一，保存后不要随意改）",
+        "y": 341,
+        "h": 51,
+        "x": 412,
+        "w": 383
+      },
+      {
+        "label": "显示名称",
+        "y": 341,
+        "h": 51,
+        "x": 807,
+        "w": 383
+      },
+      {
+        "label": "任务类型",
+        "y": 401,
+        "h": 53,
+        "x": 412,
+        "w": 383
+      },
+      {
+        "label": "超时（秒）",
+        "y": 401,
+        "h": 53,
+        "x": 807,
+        "w": 383
+      },
+      {
+        "label": "执行时刻（可选，HH:MM）",
+        "y": 462,
+        "h": 70,
+        "x": 412,
+        "w": 383
+      },
+      {
+        "label": "执行周期",
+        "y": 462,
+        "h": 70,
+        "x": 807,
+        "w": 383
+      },
+      {
+        "label": "失败重试次数（0~5）",
+        "y": 542,
+        "h": 70,
+        "x": 412,
+        "w": 383
+      },
+      {
+        "label": "重试间隔（分钟，1~120）",
+        "y": 542,
+        "h": 70,
+        "x": 807,
+        "w": 383
+      },
+      {
+        "label": "错过补跑（小时，0~24）",
+        "y": 621,
+        "h": 70,
+        "x": 412,
+        "w": 778
+      },
+      {
+        "label": "Cookie",
+        "y": 700,
+        "h": 84,
+        "x": 412,
+        "w": 778
+      },
+      {
+        "label": "成功判定",
+        "y": 793,
+        "h": 102,
+        "x": 412,
+        "w": 383
+      },
+      {
+        "label": "已签到判定（可选）",
+        "y": 793,
+        "h": 102,
+        "x": 807,
+        "w": 383
+      }
+    ],
+    "titles": [],
+    "title": {
+      "text": "编辑任务：什么值得买",
+      "color": "rgb(255, 255, 255)",
+      "size": "14px"
+    },
+    "bgEff": "rgba(0, 0, 0, 0)"
+  }
+}

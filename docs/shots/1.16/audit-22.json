@@ -1,0 +1,119 @@
+{
+ "version": "1.16 · 本系统由核桃制作",
+ "at": "2026-12-10T15:49:32.528Z",
+ "total": 22,
+ "pass": 22,
+ "fail": 0,
+ "results": [
+  {
+   "name": "登录成功",
+   "pass": true,
+   "detail": "http://<ROUTER_IP>/index.asp"
+  },
+  {
+   "name": "版本标签 1.16",
+   "pass": true,
+   "detail": "1.16 · 本系统由核桃制作"
+  },
+  {
+   "name": "任务数 1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "可见任务行 1 行（第 2 行是隐藏的历史行）",
+   "pass": true,
+   "detail": "visible=1"
+  },
+  {
+   "name": "卡片 2 张",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "页面底板 #334246",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "状态行白色（未被固件染黄）",
+   "pass": true,
+   "detail": "rgb(255, 255, 255)"
+  },
+  {
+   "name": "本页样式里无皮肤规则",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "name": "剩余 skin 规则全部来自固件 softcenter.css（非本插件）",
+   "pass": true,
+   "detail": "firmware=49"
+  },
+  {
+   "name": "预设含 smzdm 与通用",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "类型只有 adapter/http/chain",
+   "pass": true,
+   "detail": "adapter,http,chain"
+  },
+  {
+   "name": "编辑器打开",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "三组标题",
+   "pass": true,
+   "detail": "时刻与周期 / 频率细节 / 重试与补跑"
+  },
+  {
+   "name": "回填名称/类型/Cookie",
+   "pass": true,
+   "detail": "什么值得买/adapter/len=1716"
+  },
+  {
+   "name": "Cookie 框 4 行",
+   "pass": true,
+   "detail": "4"
+  },
+  {
+   "name": "历史可展开且有内容",
+   "pass": true,
+   "detail": "disp=table-row len=294"
+  },
+  {
+   "name": "日志弹层可见",
+   "pass": true,
+   "detail": "visible"
+  },
+  {
+   "name": "日志含 1.16 启动行",
+   "pass": true,
+   "detail": "checkin 1.16 启动"
+  },
+  {
+   "name": "三块左缘对齐",
+   "pass": true,
+   "detail": "456/456/456"
+  },
+  {
+   "name": "三块右缘对齐",
+   "pass": true,
+   "detail": "1164/1164/1164"
+  },
+  {
+   "name": "日志框不可拖拽",
+   "pass": true,
+   "detail": "none"
+  },
+  {
+   "name": "无 JS 运行时错误",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

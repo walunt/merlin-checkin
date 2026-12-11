@@ -1,0 +1,13 @@
+.DS_Store
+*.tar.gz
+build/
+__pycache__/
+# 构建产物，由 build.py 生成
+version
+*/version
+# Go 源码目录的构建缓存
+example-go/*.test
+.archive/
+.buildtmp/
+# 本机路由器凭据，绝不入库
+.secrets/

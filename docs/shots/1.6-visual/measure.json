@@ -1,0 +1,1093 @@
+{
+  "at": "2026-12-10T05:00:24.825Z",
+  "url": "http://<ROUTER_IP>/Module_checkin.asp",
+  "m1440": {
+    "skin": "ASUSWRT",
+    "bodyBg": "rgb(33, 51, 62)",
+    "formTitle": {
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "19.2px",
+      "radius": "0px 0px 3px 3px",
+      "border": "rgb(77, 89, 93) 1px",
+      "pad": "0px/0px/0px/0px",
+      "w": 820,
+      "h": 686.1,
+      "x": 391.3,
+      "y": 236,
+      "text": "签到助手 1.6 · 本系统由核桃制作\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t"
+    },
+    "formTables": [
+      {
+        "w": 808,
+        "h": 255
+      },
+      {
+        "w": 808,
+        "h": 222
+      }
+    ],
+    "ckTable": {
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "21.6px",
+      "radius": "0px",
+      "border": "rgb(255, 255, 255) 0px",
+      "pad": "0px/0px/0px/0px",
+      "w": 792,
+      "h": 125.8,
+      "x": 408.3,
+      "y": 690.8,
+      "text": "任务\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t地址\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t状态\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t下次执"
+    },
+    "thead": [
+      {
+        "t": "任务",
+        "w": 172
+      },
+      {
+        "t": "地址",
+        "w": 219
+      },
+      {
+        "t": "状态",
+        "w": 78
+      },
+      {
+        "t": "下次执行",
+        "w": 118
+      },
+      {
+        "t": "上次结果",
+        "w": 94
+      },
+      {
+        "t": "操作",
+        "w": 110
+      }
+    ],
+    "rows": [
+      {
+        "tds": [
+          {
+            "j": 0,
+            "w": 172,
+            "x": 409,
+            "text": "什么值得买smzdm_2 · adapter08:00（全局） · 每天"
+          },
+          {
+            "j": 1,
+            "w": 219,
+            "x": 581,
+            "text": ""
+          },
+          {
+            "j": 2,
+            "w": 78,
+            "x": 799,
+            "text": ""
+          },
+          {
+            "j": 3,
+            "w": 118,
+            "x": 877,
+            "text": "12-11 08:00今日已完成"
+          },
+          {
+            "j": 4,
+            "w": 94,
+            "x": 995,
+            "text": "已签到"
+          },
+          {
+            "j": 5,
+            "w": 110,
+            "x": 1089,
+            "text": "编辑删除"
+          }
+        ],
+        "switch": true,
+        "switchBox": {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "21.6px",
+          "radius": "0px",
+          "border": "rgba(0, 0, 0, 0) 1px",
+          "pad": "0px/0px/0px/0px",
+          "w": 52,
+          "h": 32,
+          "x": 805.7,
+          "y": 760.1,
+          "text": ""
+        },
+        "badge": {
+          "cls": "ck_badge ck_badge_already",
+          "color": "rgb(255, 204, 0)",
+          "bg": "rgb(71, 90, 95)",
+          "fontSize": "12px",
+          "text": "已签到"
+        },
+        "link": {
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "13px"
+        },
+        "plan": {
+          "cls": "ck_plan_on",
+          "color": "rgb(207, 228, 234)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "fontSize": "13px",
+          "text": "12-11 08:00"
+        }
+      }
+    ],
+    "docW": 1440,
+    "clientW": 1440,
+    "docH": 2200
+  },
+  "m1024": {
+    "skin": "ASUSWRT",
+    "bodyBg": "rgb(33, 51, 62)",
+    "formTitle": {
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "19.2px",
+      "radius": "0px 0px 3px 3px",
+      "border": "rgb(77, 89, 93) 1px",
+      "pad": "0px/0px/0px/0px",
+      "w": 820,
+      "h": 1380.5,
+      "x": 183.3,
+      "y": 236,
+      "text": "签到助手 1.6 · 本系统由核桃制作\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t"
+    },
+    "formTables": [
+      {
+        "w": 808,
+        "h": 255
+      },
+      {
+        "w": 808,
+        "h": 238
+      }
+    ],
+    "ckTable": {
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "21.6px",
+      "radius": "0px",
+      "border": "rgb(255, 255, 255) 0px",
+      "pad": "0px/0px/0px/0px",
+      "w": 792,
+      "h": 125.8,
+      "x": 200.3,
+      "y": 690.8,
+      "text": "任务\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t地址\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t状态\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t下次执"
+    },
+    "thead": [
+      {
+        "t": "任务",
+        "w": 172
+      },
+      {
+        "t": "地址",
+        "w": 219
+      },
+      {
+        "t": "状态",
+        "w": 78
+      },
+      {
+        "t": "下次执行",
+        "w": 118
+      },
+      {
+        "t": "上次结果",
+        "w": 94
+      },
+      {
+        "t": "操作",
+        "w": 110
+      }
+    ],
+    "rows": [
+      {
+        "tds": [
+          {
+            "j": 0,
+            "w": 172,
+            "x": 201,
+            "text": "什么值得买smzdm_2 · adapter08:00（全局） · 每天"
+          },
+          {
+            "j": 1,
+            "w": 219,
+            "x": 373,
+            "text": ""
+          },
+          {
+            "j": 2,
+            "w": 78,
+            "x": 591,
+            "text": ""
+          },
+          {
+            "j": 3,
+            "w": 118,
+            "x": 669,
+            "text": "12-11 08:00今日已完成"
+          },
+          {
+            "j": 4,
+            "w": 94,
+            "x": 787,
+            "text": "已签到"
+          },
+          {
+            "j": 5,
+            "w": 110,
+            "x": 881,
+            "text": "编辑删除"
+          }
+        ],
+        "switch": true,
+        "switchBox": {
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "lineHeight": "21.6px",
+          "radius": "0px",
+          "border": "rgba(0, 0, 0, 0) 1px",
+          "pad": "0px/0px/0px/0px",
+          "w": 52,
+          "h": 32,
+          "x": 597.7,
+          "y": 760.1,
+          "text": ""
+        },
+        "badge": {
+          "cls": "ck_badge ck_badge_already",
+          "color": "rgb(255, 204, 0)",
+          "bg": "rgb(71, 90, 95)",
+          "fontSize": "12px",
+          "text": "已签到"
+        },
+        "link": {
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "13px"
+        },
+        "plan": {
+          "cls": "ck_plan_on",
+          "color": "rgb(207, 228, 234)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "fontSize": "13px",
+          "text": "12-11 08:00"
+        }
+      }
+    ],
+    "docW": 1024,
+    "clientW": 1024,
+    "docH": 1650
+  },
+  "mHist": {
+    "td_bg": "rgba(0, 0, 0, 0.18)",
+    "rowH": 0,
+    "count": 0,
+    "item": null,
+    "st": null,
+    "time": null,
+    "msg": null
+  },
+  "mEdit": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "1px rgba(255, 255, 255, 0.12)",
+    "radius": "4px",
+    "pad": "12px 14px",
+    "fieldCount": 20,
+    "groups": [
+      {
+        "label": "任务 ID（唯一，保存后不要随意改）",
+        "y": 946,
+        "h": 51,
+        "inpW": 383,
+        "labColor": "rgb(185, 198, 204)",
+        "labSize": "12px",
+        "inputBg": "rgba(0, 0, 0, 0.22)",
+        "inputColor": "rgb(230, 238, 241)"
+      },
+      {
+        "label": "显示名称",
+        "y": 946,
+        "h": 51,
+        "inpW": 383,
+        "labColor": "rgb(185, 198, 204)",
+        "labSize": "12px",
+        "inputBg": "rgba(0, 0, 0, 0.22)",
+        "inputColor": "rgb(230, 238, 241)"
+      },
+      {
+        "label": "任务类型",
+        "y": 1006,
+        "h": 53,
+        "inpW": 383,
+        "labColor": "rgb(185, 198, 204)",
+        "labSize": "12px",
+        "inputBg": "rgba(0, 0, 0, 0.22)",
+        "inputColor": "rgb(230, 238, 241)"
+      },
+      {
+        "label": "超时（秒）",
+        "y": 1006,
+        "h": 53,
+        "inpW": 383,
+        "labColor": "rgb(185, 198, 204)",
+        "labSize": "12px",
+        "inputBg": "rgba(0, 0, 0, 0.22)",
+        "inputColor": "rgb(230, 238, 241)"
+      },
+      {
+        "label": "执行时刻（可选，HH:MM）",
+        "y": 1067,
+        "h": 70,
+        "inpW": 383,
+        "labColor": "rgb(185, 198, 204)",
+        "labSize": "12px",
+        "inputBg": "rgba(0, 0, 0, 0.22)",
+        "inputColor": "rgb(230, 238, 241)"
+      },
+      {
+        "label": "执行周期",
+        "y": 1067,
+        "h": 70,
+        "inpW": 383,
+        "labColor": "rgb(185, 198, 204)",
+        "labSize": "12px",
+        "inputBg": "rgba(0, 0, 0, 0.22)",
+        "inputColor": "rgb(230, 238, 241)"
+      },
+      {
+        "label": "失败重试次数（0~5）",
+        "y": 1147,
+        "h": 70,
+        "inpW": 383,
+        "labColor": "rgb(185, 198, 204)",
+        "labSize": "12px",
+        "inputBg": "rgba(0, 0, 0, 0.22)",
+        "inputColor": "rgb(230, 238, 241)"
+      },
+      {
+        "label": "重试间隔（分钟，1~120）",
+        "y": 1147,
+        "h": 70,
+        "inpW": 383,
+        "labColor": "rgb(185, 198, 204)",
+        "labSize": "12px",
+        "inputBg": "rgba(0, 0, 0, 0.22)",
+        "inputColor": "rgb(230, 238, 241)"
+      },
+      {
+        "label": "错过补跑（小时，0~24）",
+        "y": 1226,
+        "h": 70,
+        "inpW": 778,
+        "labColor": "rgb(185, 198, 204)",
+        "labSize": "12px",
+        "inputBg": "rgba(0, 0, 0, 0.22)",
+        "inputColor": "rgb(230, 238, 241)"
+      },
+      {
+        "label": "Cookie",
+        "y": 1305,
+        "h": 84,
+        "inpW": 778,
+        "labColor": "rgb(185, 198, 204)",
+        "labSize": "12px",
+        "inputBg": "rgba(0, 0, 0, 0.22)",
+        "inputColor": "rgb(230, 238, 241)"
+      },
+      {
+        "label": "成功判定",
+        "y": 1398,
+        "h": 102,
+        "inpW": 383,
+        "labColor": "rgb(185, 198, 204)",
+        "labSize": "12px",
+        "inputBg": "rgba(0, 0, 0, 0.22)",
+        "inputColor": "rgb(230, 238, 241)"
+      },
+      {
+        "label": "已签到判定（可选）",
+        "y": 1398,
+        "h": 102,
+        "inpW": 383,
+        "labColor": "rgb(185, 198, 204)",
+        "labSize": "12px",
+        "inputBg": "rgba(0, 0, 0, 0.22)",
+        "inputColor": "rgb(230, 238, 241)"
+      }
+    ],
+    "gaps": [
+      {
+        "from": "显示名称",
+        "to": "任务类型",
+        "gap": 9
+      },
+      {
+        "from": "超时（秒）",
+        "to": "执行时刻（可选，HH:MM）",
+        "gap": 8
+      },
+      {
+        "from": "执行周期",
+        "to": "失败重试次数（0~5）",
+        "gap": 10
+      },
+      {
+        "from": "重试间隔（分钟，1~120）",
+        "to": "错过补跑（小时，0~24）",
+        "gap": 9
+      },
+      {
+        "from": "错过补跑（小时，0~24）",
+        "to": "Cookie",
+        "gap": 9
+      },
+      {
+        "from": "Cookie",
+        "to": "成功判定",
+        "gap": 9
+      }
+    ],
+    "routerTime": {
+      "text": "路由器当前时间：2026-12-10 13:00:09",
+      "color": "rgb(138, 151, 157)",
+      "fontSize": "11px"
+    },
+    "hint": {
+      "color": "rgb(138, 151, 157)",
+      "fontSize": "11px"
+    }
+  },
+  "mLog": {
+    "visible": "visible",
+    "w": 740,
+    "h": 512,
+    "x": 440,
+    "y": 244,
+    "bg": "rgb(0, 0, 0)",
+    "title": "应用中，请稍后 ...",
+    "titleColor": "rgb(255, 255, 255)",
+    "taColor": "rgb(255, 255, 255)",
+    "taBg": "rgba(0, 0, 0, 0)",
+    "taFont": "11px",
+    "overlayBg": "rgba(68, 79, 83, 0.85)"
+  },
+  "skins": {
+    "ASUSWRT": {
+      "skin": "ASUSWRT",
+      "bodyBg": "rgb(33, 51, 62)",
+      "formTitle": {
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "19.2px",
+        "radius": "0px 0px 3px 3px",
+        "border": "rgb(77, 89, 93) 1px",
+        "pad": "0px/0px/0px/0px",
+        "w": 820,
+        "h": 1380.5,
+        "x": 391.3,
+        "y": 236,
+        "text": "签到助手 1.6 · 本系统由核桃制作\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t"
+      },
+      "formTables": [
+        {
+          "w": 808,
+          "h": 255
+        },
+        {
+          "w": 808,
+          "h": 238
+        }
+      ],
+      "ckTable": {
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "21.6px",
+        "radius": "0px",
+        "border": "rgb(255, 255, 255) 0px",
+        "pad": "0px/0px/0px/0px",
+        "w": 792,
+        "h": 125.8,
+        "x": 408.3,
+        "y": 690.8,
+        "text": "任务\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t地址\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t状态\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t下次执"
+      },
+      "thead": [
+        {
+          "t": "任务",
+          "w": 172
+        },
+        {
+          "t": "地址",
+          "w": 219
+        },
+        {
+          "t": "状态",
+          "w": 78
+        },
+        {
+          "t": "下次执行",
+          "w": 118
+        },
+        {
+          "t": "上次结果",
+          "w": 94
+        },
+        {
+          "t": "操作",
+          "w": 110
+        }
+      ],
+      "rows": [
+        {
+          "tds": [
+            {
+              "j": 0,
+              "w": 172,
+              "x": 409,
+              "text": "什么值得买smzdm_2 · adapter08:00（全局） · 每天"
+            },
+            {
+              "j": 1,
+              "w": 219,
+              "x": 581,
+              "text": ""
+            },
+            {
+              "j": 2,
+              "w": 78,
+              "x": 799,
+              "text": ""
+            },
+            {
+              "j": 3,
+              "w": 118,
+              "x": 877,
+              "text": "12-11 08:00今日已完成"
+            },
+            {
+              "j": 4,
+              "w": 94,
+              "x": 995,
+              "text": "已签到"
+            },
+            {
+              "j": 5,
+              "w": 110,
+              "x": 1089,
+              "text": "编辑删除"
+            }
+          ],
+          "switch": true,
+          "switchBox": {
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "13px",
+            "fontWeight": "400",
+            "lineHeight": "21.6px",
+            "radius": "0px",
+            "border": "rgba(0, 0, 0, 0) 1px",
+            "pad": "0px/0px/0px/0px",
+            "w": 52,
+            "h": 32,
+            "x": 805.7,
+            "y": 760.1,
+            "text": ""
+          },
+          "badge": {
+            "cls": "ck_badge ck_badge_already",
+            "color": "rgb(255, 204, 0)",
+            "bg": "rgb(71, 90, 95)",
+            "fontSize": "12px",
+            "text": "已签到"
+          },
+          "link": {
+            "color": "rgb(255, 255, 255)",
+            "fontSize": "13px"
+          },
+          "plan": {
+            "cls": "ck_plan_on",
+            "color": "rgb(207, 228, 234)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "13px",
+            "text": "12-11 08:00"
+          }
+        }
+      ],
+      "docW": 1440,
+      "clientW": 1440,
+      "docH": 1650
+    },
+    "ROG": {
+      "skin": "ROG",
+      "bodyBg": "rgb(33, 51, 62)",
+      "formTitle": {
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "19.2px",
+        "radius": "0px 0px 3px 3px",
+        "border": "rgb(77, 89, 93) 1px",
+        "pad": "0px/0px/0px/0px",
+        "w": 820,
+        "h": 1380.5,
+        "x": 391.3,
+        "y": 106,
+        "text": "签到助手 1.6 · 本系统由核桃制作\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t"
+      },
+      "formTables": [
+        {
+          "w": 808,
+          "h": 255
+        },
+        {
+          "w": 808,
+          "h": 238
+        }
+      ],
+      "ckTable": {
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "21.6px",
+        "radius": "0px",
+        "border": "rgb(255, 255, 255) 0px",
+        "pad": "0px/0px/0px/0px",
+        "w": 792,
+        "h": 125.8,
+        "x": 408.3,
+        "y": 560.8,
+        "text": "任务\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t地址\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t状态\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t下次执"
+      },
+      "thead": [
+        {
+          "t": "任务",
+          "w": 172
+        },
+        {
+          "t": "地址",
+          "w": 219
+        },
+        {
+          "t": "状态",
+          "w": 78
+        },
+        {
+          "t": "下次执行",
+          "w": 118
+        },
+        {
+          "t": "上次结果",
+          "w": 94
+        },
+        {
+          "t": "操作",
+          "w": 110
+        }
+      ],
+      "rows": [
+        {
+          "tds": [
+            {
+              "j": 0,
+              "w": 172,
+              "x": 409,
+              "text": "什么值得买smzdm_2 · adapter08:00（全局） · 每天"
+            },
+            {
+              "j": 1,
+              "w": 219,
+              "x": 581,
+              "text": ""
+            },
+            {
+              "j": 2,
+              "w": 78,
+              "x": 799,
+              "text": ""
+            },
+            {
+              "j": 3,
+              "w": 118,
+              "x": 877,
+              "text": "12-11 08:00今日已完成"
+            },
+            {
+              "j": 4,
+              "w": 94,
+              "x": 995,
+              "text": "已签到"
+            },
+            {
+              "j": 5,
+              "w": 110,
+              "x": 1089,
+              "text": "编辑删除"
+            }
+          ],
+          "switch": true,
+          "switchBox": {
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "13px",
+            "fontWeight": "400",
+            "lineHeight": "21.6px",
+            "radius": "0px",
+            "border": "rgba(0, 0, 0, 0) 1px",
+            "pad": "0px/0px/0px/0px",
+            "w": 52,
+            "h": 32,
+            "x": 805.7,
+            "y": 630.1,
+            "text": ""
+          },
+          "badge": {
+            "cls": "ck_badge ck_badge_already",
+            "color": "rgb(255, 204, 0)",
+            "bg": "rgb(71, 90, 95)",
+            "fontSize": "12px",
+            "text": "已签到"
+          },
+          "link": {
+            "color": "rgb(240, 138, 156)",
+            "fontSize": "13px"
+          },
+          "plan": {
+            "cls": "ck_plan_on",
+            "color": "rgb(207, 228, 234)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "13px",
+            "text": "12-11 08:00"
+          }
+        }
+      ],
+      "docW": 1440,
+      "clientW": 1440,
+      "docH": 1520
+    },
+    "TUF": {
+      "skin": "TUF",
+      "bodyBg": "rgb(33, 51, 62)",
+      "formTitle": {
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "19.2px",
+        "radius": "0px 0px 3px 3px",
+        "border": "rgb(77, 89, 93) 1px",
+        "pad": "0px/0px/0px/0px",
+        "w": 820,
+        "h": 1380.5,
+        "x": 391.3,
+        "y": 106,
+        "text": "签到助手 1.6 · 本系统由核桃制作\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t"
+      },
+      "formTables": [
+        {
+          "w": 808,
+          "h": 255
+        },
+        {
+          "w": 808,
+          "h": 238
+        }
+      ],
+      "ckTable": {
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "21.6px",
+        "radius": "0px",
+        "border": "rgb(255, 255, 255) 0px",
+        "pad": "0px/0px/0px/0px",
+        "w": 792,
+        "h": 125.8,
+        "x": 408.3,
+        "y": 560.8,
+        "text": "任务\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t地址\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t状态\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t下次执"
+      },
+      "thead": [
+        {
+          "t": "任务",
+          "w": 172
+        },
+        {
+          "t": "地址",
+          "w": 219
+        },
+        {
+          "t": "状态",
+          "w": 78
+        },
+        {
+          "t": "下次执行",
+          "w": 118
+        },
+        {
+          "t": "上次结果",
+          "w": 94
+        },
+        {
+          "t": "操作",
+          "w": 110
+        }
+      ],
+      "rows": [
+        {
+          "tds": [
+            {
+              "j": 0,
+              "w": 172,
+              "x": 409,
+              "text": "什么值得买smzdm_2 · adapter08:00（全局） · 每天"
+            },
+            {
+              "j": 1,
+              "w": 219,
+              "x": 581,
+              "text": ""
+            },
+            {
+              "j": 2,
+              "w": 78,
+              "x": 799,
+              "text": ""
+            },
+            {
+              "j": 3,
+              "w": 118,
+              "x": 877,
+              "text": "12-11 08:00今日已完成"
+            },
+            {
+              "j": 4,
+              "w": 94,
+              "x": 995,
+              "text": "已签到"
+            },
+            {
+              "j": 5,
+              "w": 110,
+              "x": 1089,
+              "text": "编辑删除"
+            }
+          ],
+          "switch": true,
+          "switchBox": {
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "13px",
+            "fontWeight": "400",
+            "lineHeight": "21.6px",
+            "radius": "0px",
+            "border": "rgba(0, 0, 0, 0) 1px",
+            "pad": "0px/0px/0px/0px",
+            "w": 52,
+            "h": 32,
+            "x": 805.7,
+            "y": 630.1,
+            "text": ""
+          },
+          "badge": {
+            "cls": "ck_badge ck_badge_already",
+            "color": "rgb(255, 204, 0)",
+            "bg": "rgb(71, 90, 95)",
+            "fontSize": "12px",
+            "text": "已签到"
+          },
+          "link": {
+            "color": "rgb(224, 176, 96)",
+            "fontSize": "13px"
+          },
+          "plan": {
+            "cls": "ck_plan_on",
+            "color": "rgb(207, 228, 234)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "13px",
+            "text": "12-11 08:00"
+          }
+        }
+      ],
+      "docW": 1440,
+      "clientW": 1440,
+      "docH": 1520
+    },
+    "TS": {
+      "skin": "TS",
+      "bodyBg": "rgb(33, 51, 62)",
+      "formTitle": {
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "19.2px",
+        "radius": "0px 0px 3px 3px",
+        "border": "rgb(77, 89, 93) 1px",
+        "pad": "0px/0px/0px/0px",
+        "w": 820,
+        "h": 1380.5,
+        "x": 391.3,
+        "y": 106,
+        "text": "签到助手 1.6 · 本系统由核桃制作\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t"
+      },
+      "formTables": [
+        {
+          "w": 808,
+          "h": 255
+        },
+        {
+          "w": 808,
+          "h": 238
+        }
+      ],
+      "ckTable": {
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "21.6px",
+        "radius": "0px",
+        "border": "rgb(255, 255, 255) 0px",
+        "pad": "0px/0px/0px/0px",
+        "w": 792,
+        "h": 125.8,
+        "x": 408.3,
+        "y": 560.8,
+        "text": "任务\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t地址\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t状态\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t下次执"
+      },
+      "thead": [
+        {
+          "t": "任务",
+          "w": 172
+        },
+        {
+          "t": "地址",
+          "w": 219
+        },
+        {
+          "t": "状态",
+          "w": 78
+        },
+        {
+          "t": "下次执行",
+          "w": 118
+        },
+        {
+          "t": "上次结果",
+          "w": 94
+        },
+        {
+          "t": "操作",
+          "w": 110
+        }
+      ],
+      "rows": [
+        {
+          "tds": [
+            {
+              "j": 0,
+              "w": 172,
+              "x": 409,
+              "text": "什么值得买smzdm_2 · adapter08:00（全局） · 每天"
+            },
+            {
+              "j": 1,
+              "w": 219,
+              "x": 581,
+              "text": ""
+            },
+            {
+              "j": 2,
+              "w": 78,
+              "x": 799,
+              "text": ""
+            },
+            {
+              "j": 3,
+              "w": 118,
+              "x": 877,
+              "text": "12-11 08:00今日已完成"
+            },
+            {
+              "j": 4,
+              "w": 94,
+              "x": 995,
+              "text": "已签到"
+            },
+            {
+              "j": 5,
+              "w": 110,
+              "x": 1089,
+              "text": "编辑删除"
+            }
+          ],
+          "switch": true,
+          "switchBox": {
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "13px",
+            "fontWeight": "400",
+            "lineHeight": "21.6px",
+            "radius": "0px",
+            "border": "rgba(0, 0, 0, 0) 1px",
+            "pad": "0px/0px/0px/0px",
+            "w": 52,
+            "h": 32,
+            "x": 805.7,
+            "y": 630.1,
+            "text": ""
+          },
+          "badge": {
+            "cls": "ck_badge ck_badge_already",
+            "color": "rgb(255, 204, 0)",
+            "bg": "rgb(71, 90, 95)",
+            "fontSize": "12px",
+            "text": "已签到"
+          },
+          "link": {
+            "color": "rgb(90, 230, 212)",
+            "fontSize": "13px"
+          },
+          "plan": {
+            "cls": "ck_plan_on",
+            "color": "rgb(207, 228, 234)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "13px",
+            "text": "12-11 08:00"
+          }
+        }
+      ],
+      "docW": 1440,
+      "clientW": 1440,
+      "docH": 1520
+    }
+  }
+}

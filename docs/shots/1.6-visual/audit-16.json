@@ -1,0 +1,517 @@
+{
+  "at": "2026-12-10T06:44:02.113Z",
+  "source": "真机 <ROUTER_IP> 实测取色 + shared/contrast.js audit()",
+  "colors": {
+    "TD": "#475A5F",
+    "TH": "#2F3A3E",
+    "TITLE": "#4D595D",
+    "BODY": "#21333E",
+    "B_OK": "#456A62",
+    "B_ALREADY": "#4A6776",
+    "B_FAIL": "#625A5E",
+    "B_NEVER": "#546569",
+    "HIST": "#3A4A4E",
+    "INPUT": "#37464A",
+    "BTN": "#56676C"
+  },
+  "total": 55,
+  "pass": 30,
+  "fail": 25,
+  "results": [
+    {
+      "label": "表头文字·现状(黑字被固件规则抢走)",
+      "fg": "#000000",
+      "bg": "#2F3A3E",
+      "kind": "text",
+      "ratio": 1.8,
+      "threshold": 4.5,
+      "pass": false
+    },
+    {
+      "label": "表头文字·应改为白字",
+      "fg": "#FFFFFF",
+      "bg": "#2F3A3E",
+      "kind": "text",
+      "ratio": 11.69,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "任务名(主文)",
+      "fg": "#FFFFFF",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 7.25,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "任务副行 .ck_url(次文)",
+      "fg": "#a8b6bc",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 3.48,
+      "threshold": 4.5,
+      "pass": false
+    },
+    {
+      "label": "任务副行·悬停行底",
+      "fg": "#a8b6bc",
+      "bg": "#4E6165",
+      "kind": "text",
+      "ratio": 3.13,
+      "threshold": 4.5,
+      "pass": false
+    },
+    {
+      "label": "下次执行 .ck_plan_on",
+      "fg": "#cfe4ea",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 5.5,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "下次执行·已停用 .ck_plan_off",
+      "fg": "#c3d0d4",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 4.59,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "下次执行·等待重试 .ck_plan_retry",
+      "fg": "#f5cf8a",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 4.9,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "今日已完成 .ck_plan_done 11px",
+      "fg": "#7fe6b4",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 4.79,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "徽章·成功 设计值",
+      "fg": "#4ecb8d",
+      "bg": "#456A62",
+      "kind": "text",
+      "ratio": 2.94,
+      "threshold": 4.5,
+      "pass": false
+    },
+    {
+      "label": "徽章·已签到 设计值",
+      "fg": "#6cb6f0",
+      "bg": "#4A6776",
+      "kind": "text",
+      "ratio": 2.74,
+      "threshold": 4.5,
+      "pass": false
+    },
+    {
+      "label": "徽章·失败 设计值",
+      "fg": "#ef7d7d",
+      "bg": "#625A5E",
+      "kind": "text",
+      "ratio": 2.51,
+      "threshold": 4.5,
+      "pass": false
+    },
+    {
+      "label": "徽章·尚未执行 设计值",
+      "fg": "#9aa7ad",
+      "bg": "#546569",
+      "kind": "text",
+      "ratio": 2.47,
+      "threshold": 4.5,
+      "pass": false
+    },
+    {
+      "label": "徽章·现状(全部被染成 #FFCC00 on #475a5f)",
+      "fg": "#FFCC00",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 4.8,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "链接 .ck_link 设计值 ASUSWRT",
+      "fg": "#7fd0e8",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 4.18,
+      "threshold": 4.5,
+      "pass": false
+    },
+    {
+      "label": "链接 .ck_link 现状(白字，皮肤色全失效)",
+      "fg": "#FFFFFF",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 7.25,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "危险链接 删除 设计值",
+      "fg": "#ef7d7d",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 2.73,
+      "threshold": 4.5,
+      "pass": false
+    },
+    {
+      "label": "链接 ROG #f08a9c",
+      "fg": "#f08a9c",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 3.05,
+      "threshold": 4.5,
+      "pass": false
+    },
+    {
+      "label": "链接 TUF #e0b060",
+      "fg": "#e0b060",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 3.64,
+      "threshold": 4.5,
+      "pass": false
+    },
+    {
+      "label": "链接 TS #5ae6d4",
+      "fg": "#5ae6d4",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 4.73,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "提示 .ck_hint 设计值",
+      "fg": "#8a979d",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 2.42,
+      "threshold": 4.5,
+      "pass": false
+    },
+    {
+      "label": "提示 .ck_hint 现状(被染黄)",
+      "fg": "#FFCC00",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 4.8,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "状态行 #checkin_status(黄)",
+      "fg": "#FFCC00",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 4.8,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "状态行 若改中性色 #cfe4ea",
+      "fg": "#cfe4ea",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 5.5,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "空态 .ck_empty",
+      "fg": "#93a3aa",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 2.78,
+      "threshold": 4.5,
+      "pass": false
+    },
+    {
+      "label": "空态 建议 #b9c6cc",
+      "fg": "#b9c6cc",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 4.15,
+      "threshold": 4.5,
+      "pass": false
+    },
+    {
+      "label": "历史行正文(白)",
+      "fg": "#FFFFFF",
+      "bg": "#3A4A4E",
+      "kind": "text",
+      "ratio": 9.25,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "历史头 .ck_hist_head",
+      "fg": "#cfdade",
+      "bg": "#3A4A4E",
+      "kind": "text",
+      "ratio": 6.49,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "历史时间 .ck_hist_time",
+      "fg": "#c3d0d4",
+      "bg": "#3A4A4E",
+      "kind": "text",
+      "ratio": 5.86,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "历史状态 .ck_hist_st",
+      "fg": "#dfe8eb",
+      "bg": "#3A4A4E",
+      "kind": "text",
+      "ratio": 7.44,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "历史消息 .ck_hist_msg",
+      "fg": "#dfe8eb",
+      "bg": "#3A4A4E",
+      "kind": "text",
+      "ratio": 7.44,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "编辑器分组标题 h3 #FFFFFF",
+      "fg": "#FFFFFF",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 7.25,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "字段标签 .ck_field label",
+      "fg": "#b9c6cc",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 4.15,
+      "threshold": 4.5,
+      "pass": false
+    },
+    {
+      "label": "输入值 #e6eef1 on 输入框底",
+      "fg": "#e6eef1",
+      "bg": "#37464A",
+      "kind": "text",
+      "ratio": 8.36,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "占位符 placeholder(默认灰)",
+      "fg": "#8a979d",
+      "bg": "#37464A",
+      "kind": "text",
+      "ratio": 3.27,
+      "threshold": 4.5,
+      "pass": false
+    },
+    {
+      "label": "周几多选 .ck_week_box label",
+      "fg": "#cfdade",
+      "bg": "#475A5F",
+      "kind": "text",
+      "ratio": 5.09,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": ".ck_btn 文字",
+      "fg": "#e6eef1",
+      "bg": "#56676C",
+      "kind": "text",
+      "ratio": 5.03,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": ".ck_btn 文字·悬停",
+      "fg": "#e6eef1",
+      "bg": "#637377",
+      "kind": "text",
+      "ratio": 4.2,
+      "threshold": 4.5,
+      "pass": false
+    },
+    {
+      "label": ".ck_btn_primary 文字",
+      "fg": "#bfeaf7",
+      "bg": "#56676C",
+      "kind": "text",
+      "ratio": 4.6,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "FormTitle 标题 16px 白字",
+      "fg": "#FFFFFF",
+      "bg": "#4D595D",
+      "kind": "text",
+      "ratio": 7.23,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "SimpleNote 说明文字",
+      "fg": "#FFFFFF",
+      "bg": "#4D595D",
+      "kind": "text",
+      "ratio": 7.23,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "表单分组标题条 白字(渐变浅端 #92A0A5)",
+      "fg": "#FFFFFF",
+      "bg": "#92A0A5",
+      "kind": "text",
+      "ratio": 2.69,
+      "threshold": 4.5,
+      "pass": false
+    },
+    {
+      "label": "表单分组标题条 白字(渐变深端 #66757C)",
+      "fg": "#FFFFFF",
+      "bg": "#66757C",
+      "kind": "text",
+      "ratio": 4.77,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "焦点环·链接(现状 outline:none，视为 1.00)",
+      "fg": "#475A5F",
+      "bg": "#475A5F",
+      "kind": "nontext",
+      "ratio": 1,
+      "threshold": 3,
+      "pass": false
+    },
+    {
+      "label": "输入框聚焦边框 #7fd0e8 vs 外侧底色",
+      "fg": "#7fd0e8",
+      "bg": "#475A5F",
+      "kind": "nontext",
+      "ratio": 4.18,
+      "threshold": 3,
+      "pass": true
+    },
+    {
+      "label": "输入框默认边框 rgba(255,255,255,.2) 合成 vs 底色",
+      "fg": "#6C7B7F",
+      "bg": "#475A5F",
+      "kind": "nontext",
+      "ratio": 1.65,
+      "threshold": 3,
+      "pass": false
+    },
+    {
+      "label": "开关·开 蓝条 vs 行底色",
+      "fg": "#279FD9",
+      "bg": "#475A5F",
+      "kind": "nontext",
+      "ratio": 2.43,
+      "threshold": 3,
+      "pass": false
+    },
+    {
+      "label": "开关·关 灰条 vs 行底色",
+      "fg": "#717171",
+      "bg": "#475A5F",
+      "kind": "nontext",
+      "ratio": 1.49,
+      "threshold": 3,
+      "pass": false
+    },
+    {
+      "label": "开关滑块 白 vs 蓝条",
+      "fg": "#FFFFFF",
+      "bg": "#279FD9",
+      "kind": "nontext",
+      "ratio": 2.98,
+      "threshold": 3,
+      "pass": false
+    },
+    {
+      "label": "开关滑块 白 vs 灰条",
+      "fg": "#FFFFFF",
+      "bg": "#717171",
+      "kind": "nontext",
+      "ratio": 4.88,
+      "threshold": 3,
+      "pass": true
+    },
+    {
+      "label": "编辑器外框 rgba(255,255,255,.12) vs 底色",
+      "fg": "#5D6E72",
+      "bg": "#475A5F",
+      "kind": "nontext",
+      "ratio": 1.36,
+      "threshold": 3,
+      "pass": false
+    },
+    {
+      "label": "任务行分隔线 rgba(255,255,255,.07) vs 底色",
+      "fg": "#54666A",
+      "bg": "#475A5F",
+      "kind": "nontext",
+      "ratio": 1.2,
+      "threshold": 3,
+      "pass": false
+    },
+    {
+      "label": "日志弹层 标题白字 on 黑",
+      "fg": "#FFFFFF",
+      "bg": "#000000",
+      "kind": "text",
+      "ratio": 21,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "日志正文 11px 白字 on 黑",
+      "fg": "#FFFFFF",
+      "bg": "#000000",
+      "kind": "text",
+      "ratio": 21,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "label": "日志弹层遮罩上的页面文字(rgba(68,79,83,.85) 合成)",
+      "fg": "#FFFFFF",
+      "bg": "#3F4B50",
+      "kind": "text",
+      "ratio": 9,
+      "threshold": 4.5,
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+ "fails": [],
+ "steps": [
+  {
+   "name": "A1 版本标签",
+   "pass": true,
+   "detail": "1.5 · 本系统由核桃制作"
+  },
+  {
+   "name": "A2 状态行有内容（5s 轮询）",
+   "pass": true,
+   "detail": "【2026-12-09 20:12:39】运行正常（PID：1782），上次执行：2026-12-09"
+  },
+  {
+   "name": "A3 每日执行时刻格式 HH:MM",
+   "pass": true,
+   "detail": "08:00"
+  },
+  {
+   "name": "A4 预设下拉已加载",
+   "pass": true,
+   "detail": "|从预设添加... / smzdm|什么值得买 / generic|通用（空白模板）"
+  },
+  {
+   "name": "A5 任务数与 dbus 一致",
+   "pass": true,
+   "detail": "dbus=1 页面=1"
+  },
+  {
+   "name": "A6 行内显示 名称/id/类型",
+   "pass": true,
+   "detail": "什么值得买smzdm_2 · adapter启用已签到编辑删除"
+  },
+  {
+   "name": "B1 启用开关可切换并还原",
+   "pass": true,
+   "detail": "true→false→true"
+  },
+  {
+   "name": "B2 启动补跑开关可切换并还原",
+   "pass": true,
+   "detail": "false→true→false"
+  },
+  {
+   "name": "B3 时刻输入框可编辑",
+   "pass": true,
+   "detail": "改后=09:30, 已还原=08:00"
+  },
+  {
+   "name": "B4 访问令牌输入框可编辑",
+   "pass": true,
+   "detail": "改后=probe-123, 已还原(len=0)"
+  },
+  {
+   "name": "B5 「立即签到」按钮存在且可用",
+   "pass": true,
+   "detail": "undefined"
+  },
+  {
+   "name": "B6 「查看日志」按钮存在",
+   "pass": true,
+   "detail": "undefined"
+  },
+  {
+   "name": "C1 行内「编辑」打开面板",
+   "pass": true,
+   "detail": "编辑任务：什么值得买/什么值得买"
+  },
+  {
+   "name": "C2 编辑回填正确",
+   "pass": true,
+   "detail": "name=什么值得买 type=adapter id=smzdm_2 cookieLen=1716"
+  },
+  {
+   "name": "C3 取消后编辑器关闭",
+   "pass": true,
+   "detail": "none"
+  },
+  {
+   "name": "C4 状态列显示启用/停用（只读文本）",
+   "pass": true,
+   "detail": "{\"text\":\"启用\",\"links\":0}"
+  },
+  {
+   "name": "C5 任务行三个入口齐全（状态/编辑/删除）",
+   "pass": true,
+   "detail": "编辑,删除"
+  },
+  {
+   "name": "D0 「新增任务」打开编辑器",
+   "pass": true,
+   "detail": "新增任务"
+  },
+  {
+   "name": "D1 非法请求头 JSON 被拦截",
+   "pass": true,
+   "detail": "请求头不是合法的 JSON，请检查格式。"
+  },
+  {
+   "name": "D2 chain 空步骤被拦截",
+   "pass": true,
+   "detail": "多步任务需要填写步骤 JSON。"
+  },
+  {
+   "name": "D3 chain 步骤 JSON 格式错误被拦截",
+   "pass": true,
+   "detail": "步骤 JSON 格式有误，请检查。"
+  },
+  {
+   "name": "D4 空任务名被拦截",
+   "pass": true,
+   "detail": "任务名称不能为空。"
+  },
+  {
+   "name": "D5 http 无地址被拦截",
+   "pass": true,
+   "detail": "HTTP 任务需要填写请求地址。"
+  },
+  {
+   "name": "D6 script 无脚本路径被拦截",
+   "pass": true,
+   "detail": "脚本任务需要填写脚本路径。"
+  },
+  {
+   "name": "D7 adapter：地址/步骤/脚本隐藏，Cookie 可见",
+   "pass": true,
+   "detail": "{\"http\":\"none\",\"chain\":\"none\",\"script\":\"none\",\"cookie\":\"block\"}"
+  },
+  {
+   "name": "D8 http：地址字段显示",
+   "pass": true,
+   "detail": "{\"http\":\"block\",\"chain\":\"none\",\"script\":\"none\",\"cookie\":\"block\"}"
+  },
+  {
+   "name": "D9 chain：步骤字段显示",
+   "pass": true,
+   "detail": "{\"http\":\"none\",\"chain\":\"block\",\"script\":\"none\",\"cookie\":\"block\"}"
+  },
+  {
+   "name": "D10 script：脚本字段显示",
+   "pass": true,
+   "detail": "{\"http\":\"none\",\"chain\":\"none\",\"script\":\"block\",\"cookie\":\"block\"}"
+  },
+  {
+   "name": "E1 新增+确定进列表",
+   "pass": true,
+   "detail": "count=2 id=task2"
+  },
+  {
+   "name": "E2 同名新任务 id 自动去重",
+   "pass": true,
+   "detail": "id0=task2 id1=task3"
+  },
+  {
+   "name": "E3 编辑后取消：名字未变",
+   "pass": true,
+   "detail": "取消回滚正常"
+  },
+  {
+   "name": "E4 编辑后确定：名字生效",
+   "pass": true,
+   "detail": "任务已更新，记得点下方「提交」保存到路由器。"
+  },
+  {
+   "name": "E5 预设进入草稿（列表不变）",
+   "pass": true,
+   "detail": "什么值得买/adapter/cookieLen=11"
+  },
+  {
+   "name": "E6 预设取消后列表不变",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "name": "E7 删除临时任务回到基线",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "name": "E8 提交日志「已同步」",
+   "pass": true,
+   "detail": "【2026年12月09日 20:13:05】: 已同步 1 个签到任务到配置文件。"
+  },
+  {
+   "name": "E9 提交后自动刷新且任务保持",
+   "pass": true,
+   "detail": "count=1"
+  },
+  {
+   "name": "F1 查看日志弹层有内容",
+   "pass": true,
+   "detail": "len=404"
+  },
+  {
+   "name": "F2 手动模式按钮=手动关闭",
+   "pass": true,
+   "detail": "手动关闭"
+  },
+  {
+   "name": "F3 「手动关闭」有效",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "F4 点立即签到后日志弹层打开",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "F5 点背景：自动关闭被取消（转手动）",
+   "pass": true,
+   "detail": "自动关闭（6） → 手动关闭"
+  },
+  {
+   "name": "F6 取消自动关闭后弹层保持",
+   "pass": true,
+   "detail": "stillOpen=true"
+  },
+  {
+   "name": "F7 立即签到日志有执行结果",
+   "pass": true,
+   "detail": "【2026-12-09 20:13:17】手动执行签到（2026-12-09 20:13:17） | 【2026-12-09 20:13:17】  ☑️ 今日已签到 | 【2026-12-09 20:13:17】本轮完成：成功 0，已签到 1，失败 0"
+  },
+  {
+   "name": "F8 手动关闭后弹层消失",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "F9 dbus 回读：版本 1.5 + 任务完整",
+   "pass": true,
+   "detail": "ver=1.5 ids=smzdm_2 name=什么值得买 enable=1 cookieLen=1716"
+  },
+  {
+   "name": "G1 刷新后版本/任务/设定持久化",
+   "pass": true,
+   "detail": "{\"ver\":\"1.5 · 本系统由核桃制作\",\"count\":\"1\",\"time\":\"08:00\",\"en\":true,\"name\":\"什么值得买smzdm_2 · adapter启用已签到编辑删\"}"
+  },
+  {
+   "name": "G2 页面无 JS 运行时错误",
+   "pass": true,
+   "detail": "clean"
+  }
+ ],
+ "errors": [
+  "Permissions policy violation: unload is not allowed in this document. http://<ROUTER_IP>/state.js",
+  "Permissions policy violation: unload is not allowed in this document. ",
+  "Permissions policy violation: unload is not allowed in this document. http://<ROUTER_IP>/state.js",
+  "Failed to load resource: the server responded with a status of 404 (Not Found) http://<ROUTER_IP>/re",
+  "Permissions policy violation: unload is not allowed in this document. http://<ROUTER_IP>/state.js",
+  "Failed to load resource: the server responded with a status of 404 (Not Found) http://<ROUTER_IP>/re",
+  "Permissions policy violation: unload is not allowed in this document. http://<ROUTER_IP>/state.js",
+  "Failed to load resource: the server responded with a status of 404 (Not Found) http://<ROUTER_IP>/re",
+  "Permissions policy violation: unload is not allowed in this document. http://<ROUTER_IP>/state.js",
+  "Failed to load resource: the server responded with a status of 404 (Not Found) http://<ROUTER_IP>/re",
+  "Permissions policy violation: unload is not allowed in this document. http://<ROUTER_IP>/state.js"
+ ]
+}
